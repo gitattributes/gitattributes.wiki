@@ -1,4 +1,4 @@
-Welcome to the unofficial GitAttributes wiki!
+Welcome to the GitAttributes wiki!
 
 This repository is an unofficial source of `gitattributes` files for use in your projects.
 
@@ -23,6 +23,6 @@ This repository is an unofficial source of `gitattributes` files for use in your
 - [VisualStudio](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/VisualStudio.gitattributes)
 - [Web](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Web.gitattributes)
 
-### Unofficial online tools
+### Online tools
 
 - [GitAttributes Generator](https://gitattributes.io)
