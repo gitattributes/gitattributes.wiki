@@ -5,16 +5,21 @@ This repository is an unofficial source of `gitattributes` files for use in your
 ### Languages supported
 
 - [ActionScript](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/ActionScript.gitattributes)
-- [Bellerina](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Bellerina.gitattributes)
+- [Ada](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Ada.gitattributes)
+- [Ballerina](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Ballerina.gitattributes)
 - [C++](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/C++.gitattributes)
 - [CSharp](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/CSharp.gitattributes)
 - [Common](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Common.gitattributes)
+- [Delphi](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Delphi.gitattributes)
 - [Drupal](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Drupal.gitattributes)
+- [Fortran](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Fortran.gitattributes)
+- [Fountain](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Fountain.gitattributes)
 - [Go](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Go.gitattributes)
 - [Java](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Java.gitattributes)
 - [Lua](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Lua.gitattributes)
 - [Matlab](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Matlab.gitattributes)
 - [ObjectiveC](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/ObjectiveC.gitattributes)
+- [Pascal](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Pascal.gitattributes)
 - [Perl](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Perl.gitattributes)
 - [Python](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Python.gitattributes)
 - [R](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/R.gitattributes)
@@ -25,4 +30,4 @@ This repository is an unofficial source of `gitattributes` files for use in your
 
 ### Online tools
 
-- [GitAttributes Generator](https://gitattributes.io)
+- [gitattributes.io - Create .gitattributes file for your project](https://gitattributes.io) (Outdated) on [gitattributes/gitattributes.io](https://github.com/gitattributes/gitattributes.io)
