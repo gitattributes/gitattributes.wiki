@@ -30,4 +30,4 @@ This repository is an unofficial source of `gitattributes` files for use in your
 
 ### Online tools
 
-- [gitattributes.io - Create .gitattributes file for your project](https://gitattributes.io) (Outdated) on [gitattributes/gitattributes.io](https://github.com/gitattributes/gitattributes.io)
+- `OUTDATED` [gitattributes.io - Create .gitattributes file for your project](https://gitattributes.io) on [gitattributes/gitattributes.io](https://github.com/gitattributes/gitattributes.io)
