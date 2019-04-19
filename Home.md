@@ -29,6 +29,7 @@ This repository is an unofficial source of `gitattributes` files for use in your
 - [Web](https://raw.githubusercontent.com/alexkaratarakis/gitattributes/master/Web.gitattributes)
 
 ### Online tools
+- [Gitattributes Generator](https://richienb.github.io/gitattributes-generator) on [Richienb/gitattributes-generator](https://github.com/Richienb/gitattributes-generator)
 - `ALPHA` [.gitattributes Generator
 ](https://ihopepeace.github.io/gitattributes_generator/) on [https://github.com/ihopepeace/gitattributes_generator](ihopepeace/gitattributes_generator)
 - `OUTDATED` [gitattributes.io - Create .gitattributes file for your project](https://gitattributes.io) on [gitattributes/gitattributes.io](https://github.com/gitattributes/gitattributes.io)
